@@ -15,4 +15,6 @@ Array -> Declartion
 
 Larget Element in an Array 
 
+2nd Larget Element in ana Array 
+
 
