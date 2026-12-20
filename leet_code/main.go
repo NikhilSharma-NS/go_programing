@@ -14,6 +14,7 @@ import (
 	"Gorepo/go_programing/leet_code/generate_parentheses"
 	"Gorepo/go_programing/leet_code/group_anagrams"
 	"Gorepo/go_programing/leet_code/jump_game"
+	"Gorepo/go_programing/leet_code/kth_largest_element_in_an_array"
 	"Gorepo/go_programing/leet_code/length_of_last_word"
 	"Gorepo/go_programing/leet_code/longest_palindromic_substring"
 	"Gorepo/go_programing/leet_code/longest_substring_without_repeating_characters"
@@ -176,5 +177,7 @@ func main() {
 
 	fmt.Println("find_the_index_of_the_first_occurrence_in_a_string{mississippi, issip}", find_the_index_of_the_first_occurrence_in_a_string.StrStr("mississippi", "issip"))
 	fmt.Println("find_the_index_of_the_first_occurrence_in_a_string{hello, ll}", find_the_index_of_the_first_occurrence_in_a_string.StrStr("hello", "ll"))
+
+	fmt.Println("Kth Largest Element", kth_largest_element_in_an_array.FindKthLargest([]int{1, 2, 3, 4, 5, 6, 7}, 3))
 
 }

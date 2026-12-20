@@ -3,6 +3,7 @@ package main
 import (
 	"fmt"
 	"math"
+	"slices"
 	"strconv"
 )
 
@@ -116,13 +117,21 @@ func arrayIsSortedOrNot(arr []int) bool {
 	return true
 }
 
+func kthLargestElement(arr []int, k int) int {
+
+	slices.Sort(arr) // ascending: [1 3 5 9]
+
+	return arr[len(arr)-k]
+
+}
+
 func main() {
 	declare()
-	arr := []int{1, 2, 13, 6, 7, 8, 4, 13}
+	arr := []int{1, 2, 13, 6, 7, 8, 4, 43}
 	large := larget_element_in_array(arr)
 	fmt.Println("Largest Number is", large)
 
-	arr1 := []int{1, 2, 3, 4, 5, 6, 7, 13}
+	arr1 := []int{1, 2, 3, 9, 5, 6, 7, 23}
 
 	largest, second_largest := second_largest_element_in_array(arr)
 	fmt.Println("Largest Number and Second Largest ", largest, second_largest)
@@ -138,5 +147,9 @@ func main() {
 	sort := arrayIsSortedOrNot(arr1)
 
 	fmt.Println("sorted or not", sort)
+
+	duplicate := kthLargestElement(arr1, 2)
+
+	fmt.Println(duplicate)
 
 }

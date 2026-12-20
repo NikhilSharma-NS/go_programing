@@ -21,7 +21,8 @@
 | 14 | [best_time_to_buy_and_sell_stock_ii](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii)      | [best_time_to_buy_and_sell_stock_ii](https://github.com/NikhilSharma-NS/go_programing/tree/master/leet_code/best_time_to_buy_and_sell_stock_ii)     |
 | 15 | [rotate_array](https://leetcode.com/problems/rotate-array)      | [rotate_array](https://github.com/NikhilSharma-NS/go_programing/tree/master/leet_code/rotate_array)     |
 | 16 | [find_the_index_of_the_first_occurrence_in_a_string](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string)      | [find_the_index_of_the_first_occurrence_in_a_string](https://github.com/NikhilSharma-NS/go_programing/tree/master/leet_code/find_the_index_of_the_first_occurrence_in_a_string)     |
-| 17 | [largest_number](https://leetcode.com/problems/largest-number/)      | [largest_numberg](https://github.com/NikhilSharma-NS/go_programing/tree/master/leet_code/largest_number)     |
+| 17 | [largest_number](https://leetcode.com/problems/largest-number/)      | [largest_number](https://github.com/NikhilSharma-NS/go_programing/tree/master/leet_code/largest_number)     |
+| 18 | [kth_largest_element_in_an_array](https://leetcode.com/problems/kth-largest-element-in-an-array/)      | [kth_largest_element_in_an_array](https://github.com/NikhilSharma-NS/go_programing/tree/master/leet_code/kth_largest_element_in_an_array)     |
 
 
 1. Two Pointers
@@ -164,6 +165,7 @@
 
 
 
+3,292,261
 
 
 
