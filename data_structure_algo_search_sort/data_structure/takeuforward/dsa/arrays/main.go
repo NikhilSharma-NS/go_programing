@@ -1,6 +1,7 @@
 package main
 
 import (
+	"container/heap"
 	"fmt"
 	"math"
 	"slices"
@@ -125,6 +126,60 @@ func kthLargestElement(arr []int, k int) int {
 
 }
 
+// kth largest using heap
+
+type minHeap []int
+
+func (h minHeap) Len() int { return len(h) }
+
+func (h minHeap) Less(i, j int) bool { return h[i] < h[j] }
+
+func (h minHeap) Swap(i, j int) { h[i], h[j] = h[j], h[i] }
+
+func (h *minHeap) Push(x any) {
+	*h = append(*h, x.(int))
+}
+
+func (h *minHeap) Pop() any {
+	old := *h
+	n := len(old)
+	val := old[n-1]
+	*h = old[:n-1]
+	return val
+}
+
+func findKthLargestusingHeap(nums []int, k int) int {
+	if k <= 0 || k > len(nums) {
+		return 0 // or return (int, error) in production code
+	}
+
+	h := &minHeap{}
+	heap.Init(h)
+
+	for _, num := range nums {
+		heap.Push(h, num)
+		if h.Len() > k {
+			heap.Pop(h)
+		}
+	}
+
+	return (*h)[0]
+}
+
+func removeDuplicteinSortedArray(nums []int) []int {
+
+	i := 0
+
+	for j := 1; j < len(nums); j++ {
+		if nums[j] != nums[i] {
+			i = i + 1
+			nums[i] = nums[j]
+		}
+	}
+
+	return nums[:i+1]
+}
+
 func main() {
 	declare()
 	arr := []int{1, 2, 13, 6, 7, 8, 4, 43}
@@ -148,8 +203,18 @@ func main() {
 
 	fmt.Println("sorted or not", sort)
 
-	duplicate := kthLargestElement(arr1, 2)
+	kth_lar := kthLargestElement(arr1, 3)
 
-	fmt.Println(duplicate)
+	fmt.Println(kth_lar)
+
+	kth_larg_heap := findKthLargestusingHeap(arr1, 3)
+
+	fmt.Println("kth_largest using heap", kth_larg_heap)
+
+	arr_dupl := []int{1, 1, 2, 2, 2, 3, 3, 4, 5, 66, 67, 67}
+
+	non_duplicatearray := removeDuplicteinSortedArray(arr_dupl)
+
+	fmt.Println("Removed duplicare in sorted array", non_duplicatearray)
 
 }
