@@ -185,4 +185,14 @@ func main() {
 
 	fmt.Println("Cycle is of Linked List", linked_list_cycle.Hascycle(node_nn))
 
+	// 1 -> 2 -> 3 -> 2 (cycle back to n2)
+	n1 := &linked_list_cycle.ListNode{Val: 1}
+	n2 := &linked_list_cycle.ListNode{Val: 2}
+	n3 := &linked_list_cycle.ListNode{Val: 3}
+	n1.Next = n2
+	n2.Next = n3
+	n3.Next = n2
+
+	fmt.Println("Cycle is of Linked List", linked_list_cycle.Hascycle(n1))
+
 }
