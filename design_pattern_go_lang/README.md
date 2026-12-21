@@ -48,5 +48,12 @@ liskov_sub_prin.go
 Many Client Specific interfaces are better then general purpose interface
 
 ```
-interface_segregation_prin_right
+interface_segregation_prin_right.go
 ```
+ ### Dependency Inversion Principal
+
+Depend upon abstractions not concretions
+
+ ```
+ dependency_inversion_principal.go
+ ```
