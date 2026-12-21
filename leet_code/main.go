@@ -16,6 +16,7 @@ import (
 	"Gorepo/go_programing/leet_code/jump_game"
 	"Gorepo/go_programing/leet_code/kth_largest_element_in_an_array"
 	"Gorepo/go_programing/leet_code/length_of_last_word"
+	"Gorepo/go_programing/leet_code/linked_list_cycle"
 	"Gorepo/go_programing/leet_code/longest_palindromic_substring"
 	"Gorepo/go_programing/leet_code/longest_substring_without_repeating_characters"
 	"Gorepo/go_programing/leet_code/majority_element"
@@ -179,5 +180,9 @@ func main() {
 	fmt.Println("find_the_index_of_the_first_occurrence_in_a_string{hello, ll}", find_the_index_of_the_first_occurrence_in_a_string.StrStr("hello", "ll"))
 
 	fmt.Println("Kth Largest Element", kth_largest_element_in_an_array.FindKthLargest([]int{1, 2, 3, 4, 5, 6, 7}, 3))
+
+	node_nn := &linked_list_cycle.ListNode{Val: 1, Next: &linked_list_cycle.ListNode{Val: 3, Next: &linked_list_cycle.ListNode{Val: 4}}}
+
+	fmt.Println("Cycle is of Linked List", linked_list_cycle.Hascycle(node_nn))
 
 }

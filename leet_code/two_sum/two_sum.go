@@ -16,3 +16,19 @@ func TwoSum(nums []int, target int) []int {
 	return output
 
 }
+
+func twoSum_map(nums []int, target int) []int {
+	mapk := make(map[int]int)
+	var out []int
+	for i := 0; i < len(nums); i++ {
+		if v, ok := mapk[target-nums[i]]; !ok {
+			mapk[nums[i]] = i
+		} else {
+			out = append(out, v)
+			out = append(out, i)
+			return out
+		}
+	}
+	return out
+
+}
