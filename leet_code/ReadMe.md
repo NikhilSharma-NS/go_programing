@@ -93,6 +93,7 @@
 | S.No         | LeetCode Link     | Problem Solution |
 |--------------|-----------|------------|
 | 1 | [binary-search](https://leetcode.com/problems/binary-search/)      | [binary_search](https://github.com/NikhilSharma-NS/go_programing/tree/master/leet_code/binary_search)     |
+| 2 | [first-bad-versionh](https://leetcode.com/problems/first-bad-version/)      | [first_bad_version](https://github.com/NikhilSharma-NS/go_programing/tree/master/leet_code/first_bad_version)     |
 
 12.  Graph General
    
