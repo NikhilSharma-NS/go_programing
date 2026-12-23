@@ -92,6 +92,7 @@
    
 | S.No         | LeetCode Link     | Problem Solution |
 |--------------|-----------|------------|
+| 1 | [binary-search](https://leetcode.com/problems/binary-search/)      | [binary_search](https://github.com/NikhilSharma-NS/go_programing/tree/master/leet_code/binary_search)     |
 
 12.  Graph General
    
@@ -166,8 +167,8 @@
 
 
 
-r-3,292,261
-p-40
+r-3,202,605
+p-42
 
 
 

@@ -4,6 +4,7 @@ import (
 	"Gorepo/go_programing/leet_code/add_two_numbers"
 	"Gorepo/go_programing/leet_code/best_time_to_buy_and_sell_stock"
 	"Gorepo/go_programing/leet_code/best_time_to_buy_and_sell_stock_ii"
+	"Gorepo/go_programing/leet_code/binary_search"
 	"Gorepo/go_programing/leet_code/check_if_array_is_sorted_and_rotated"
 	"Gorepo/go_programing/leet_code/container_with_most_water"
 	"Gorepo/go_programing/leet_code/contains_duplicate"
@@ -194,5 +195,11 @@ func main() {
 	n3.Next = n2
 
 	fmt.Println("Cycle is of Linked List", linked_list_cycle.Hascycle(n1))
+
+	b := []int{-1, 0, 3, 5, 9, 12}
+
+	fmt.Println("Binary Search index", binary_search.Binary_Search(b, 9))
+
+	fmt.Println("Binary Search index", binary_search.Binary_Search(b, 90))
 
 }
