@@ -1,3 +1,57 @@
+A **binary tree** is a hierarchical data structure where every node has **at most two children**, usually called the **left** and **right** child.
+
+---
+
+### Core Terms You Asked About
+
+| Term | Meaning | In a Binary Tree |
+| --- | --- | --- |
+| **Root** | The topmost node with no parent. | Entry point for traversals (`root` pointer in Go/LeetCode). |
+| **Children** | Nodes directly below a given node. | At most 2: `Left` and `Right` (each can be `nil`). |
+| **Leaf node** *(typo: "leadnode")* | A node with **no children** (`Left == nil && Right == nil`). | Base case for many recursive tree problems. |
+| **Ancestor** | Any node on the path from the **root** up to a node (parent, grandparent, etc.). | `root` is an ancestor of every other node in the tree. |
+
+---
+
+### Quick Go Shape
+
+```go
+type TreeNode struct {
+    Val   int
+    Left  *TreeNode
+    Right *TreeNode
+}
+
+```
+
+* **Traversal order** determines how you visit them: **pre-order** (root → left → right), **in-order** (left → root → right), **post-order** (left → right → root), and **level-order** (BFS).
+* **Binary Search Tree (BST)** adds an ordering rule: all values in `Left` are smaller than `Val`, and all values in `Right` are greater than `Val`.
+
+
+Binary trees are usually grouped into **structural shapes** (how nodes fill the levels) and **value/ordering variants** (how keys are stored or kept balanced).
+
+---
+
+### 1. Structural Types (Shape & Fill Rules)
+
+| Type | Rule | Typical Use / Note |
+| --- | --- | --- |
+| **Full (Strict)** | Every node has **0 or 2** children (never 1). | Expression/parse trees where operators take 2 operands. |
+| **Complete** | All levels are full except possibly the last, which fills **left to right**. | Backing structure for **binary heaps** stored in arrays. |
+| **Perfect** | All internal nodes have 2 children **and** all leaves are at the same depth. | Has $2^{h+1} - 1$ nodes; ideal benchmark shape. |
+| **Balanced (Height-Balanced)** | For every node, ` | height(left) - height(right) |
+| **Degenerate / Skewed** | Every node has only **1** child (left-skewed or right-skewed). | Degrades into a linked list with $O(n)$ lookups. |
+
+---
+
+### 2. Value-Ordered & Self-Balancing Types
+
+* **Binary Search Tree (BST):** Left subtree values are smaller than the node; right subtree values are greater. Enables $O(\log n)$ average search, though unsorted inserts can skew it.
+* **Self-Balancing BSTs (AVL, Red-Black):** Automatically rotate nodes on insert/delete to guarantee $O(\log n)$ worst-case height (used in ordered maps/sets and language runtimes).
+* **Binary Heap (Min-Heap / Max-Heap):** A complete binary tree where each parent is smaller (min) or larger (max) than its children; powers priority queues.
+
+
+
 ## Part:1
 
 1)Diffrence between Linear and hierarchical data structure
@@ -313,5 +367,9 @@ Step3) Process root(1)
 o/p:4,5,2,6,7,3,1
 
 ```
+
+
+
+
 
 
