@@ -53,6 +53,7 @@
 | 2 | [group_anagrams](https://leetcode.com/problems/group-anagrams)      | [merge-intervals](https://github.com/NikhilSharma-NS/go_programing/tree/master/leet_code/group_anagrams)     |
 | 3 | [two_sum](https://leetcode.com/problems/two-sum/)      | [two_sum](https://github.com/NikhilSharma-NS/go_programing/tree/master/leet_code/two_sum)     |
 | 4 | [contains_duplicate](https://leetcode.com/problems/contains-duplicate/)      | [contains_duplicate](https://github.com/NikhilSharma-NS/go_programing/tree/master/leet_code/contains_duplicate)     |
+| 5 | [ransom_note](https://leetcode.com/problems/ransom-note/)      | [ransom_note](https://github.com/NikhilSharma-NS/go_programing/tree/master/leet_code/ransom_note)     |
 
 6. Intervals
 

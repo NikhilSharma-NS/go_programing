@@ -27,6 +27,7 @@ import (
 	"Gorepo/go_programing/leet_code/merge_sorted_array"
 	"Gorepo/go_programing/leet_code/palindrome_number"
 	"Gorepo/go_programing/leet_code/product_of_array_except_self"
+	"Gorepo/go_programing/leet_code/ransom_note"
 	"Gorepo/go_programing/leet_code/remove_duplicates_from_sorted_array"
 	"Gorepo/go_programing/leet_code/remove_duplicates_from_sorted_array_ii"
 	"Gorepo/go_programing/leet_code/remove_element"
@@ -201,5 +202,7 @@ func main() {
 	fmt.Println("Binary Search index", binary_search.Binary_Search(b, 9))
 
 	fmt.Println("Binary Search index", binary_search.Binary_Search(b, 90))
+
+	fmt.Println("CanConstruct", ransom_note.CanConstruct("aa", "aab"))
 
 }
