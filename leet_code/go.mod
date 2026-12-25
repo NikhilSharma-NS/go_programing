@@ -1,3 +1,3 @@
-module Gorepo/go_programing/leet_code
+module Gorepo/go_code/leet_code
 
 go 1.21

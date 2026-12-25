@@ -1,3 +1,3 @@
-module Go_repo/go_programing/concurrency/client_server_example/client
+module Go_repo/go_code/concurrency/client_server_example/client
 
 go 1.17

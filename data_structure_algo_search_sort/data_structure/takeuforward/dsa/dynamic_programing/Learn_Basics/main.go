@@ -1,8 +1,8 @@
 package main
 
 import (
-	data_type "Gorepo/go_programing/data_structure_algo_search_sort/data_structure/Learn_Basics/Data_Types"
-	input_output "Gorepo/go_programing/data_structure_algo_search_sort/data_structure/Learn_Basics/User_Input_Output"
+	data_type "Gorepo/go_code/data_structure_algo_search_sort/data_structure/Learn_Basics/Data_Types"
+	input_output "Gorepo/go_code/data_structure_algo_search_sort/data_structure/Learn_Basics/User_Input_Output"
 )
 
 func main() {

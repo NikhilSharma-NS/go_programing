@@ -1,9 +1,9 @@
 package main
 
 import (
-	"Gorepo/go_programing/leet_code/generate_parentheses"
-	"Gorepo/go_programing/leet_code/longest_palindromic_substring"
-	"Gorepo/go_programing/leet_code/merge_sorted_array"
+	"Gorepo/go_code/leet_code/generate_parentheses"
+	"Gorepo/go_code/leet_code/longest_palindromic_substring"
+	"Gorepo/go_code/leet_code/merge_sorted_array"
 	"testing"
 )
 

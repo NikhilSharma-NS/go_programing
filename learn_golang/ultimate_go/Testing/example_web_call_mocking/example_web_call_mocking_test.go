@@ -20,7 +20,7 @@ var feed = `<?xml version="1.0" encoding="UTF-8"?>
 <rss>
 <channel>
     <title>Going Go Programming</title>
-    <description>Golang : https://github.com/NikhilSharma-NS/go_programingo</description>
+    <description>Golang : https://github.com/niksha93/go_codeo</description>
     <link>http://www.goinggo.net/</link>
     <item>
         <pubDate>Sun, 15 Mar 2015 15:04:00 +0000</pubDate>

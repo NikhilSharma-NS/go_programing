@@ -1,8 +1,8 @@
 package main
 
 import (
-	"Gorepo/go_programing/data_structure_algo_search_sort/searching_sorting/merge_sort"
-	"Gorepo/go_programing/data_structure_algo_search_sort/searching_sorting/quick_sort"
+	"Gorepo/go_code/data_structure_algo_search_sort/searching_sorting/merge_sort"
+	"Gorepo/go_code/data_structure_algo_search_sort/searching_sorting/quick_sort"
 	"fmt"
 )
 

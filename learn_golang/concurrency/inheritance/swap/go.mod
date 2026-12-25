@@ -1,3 +1,3 @@
-module Go_repo/go_programing/concurrency/inheritance/swap
+module Go_repo/go_code/concurrency/inheritance/swap
 
 go 1.17

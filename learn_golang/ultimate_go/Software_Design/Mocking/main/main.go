@@ -1,7 +1,7 @@
 package main
 
 import (
-	pub "Gorepo/go_programing/learn_golang/ultimate_go/Software_Design/Mocking"
+	pub "Gorepo/go_code/learn_golang/ultimate_go/Software_Design/Mocking"
 	"fmt"
 )
 

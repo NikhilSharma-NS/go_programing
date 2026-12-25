@@ -1,7 +1,7 @@
 package main
 
 import (
-	"Gorepo/go_programing/data_structure_algo_search_sort/data_structure/takeuforward/dsa/dynamic_programing/pattern"
+	"Gorepo/go_code/data_structure_algo_search_sort/data_structure/takeuforward/dsa/dynamic_programing/pattern"
 	"fmt"
 )
 

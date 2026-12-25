@@ -1,4 +1,4 @@
-module Gorepo/go_programing/learn_golang/web_service_gin
+module Gorepo/go_code/learn_golang/web_service_gin
 
 go 1.21.8
 

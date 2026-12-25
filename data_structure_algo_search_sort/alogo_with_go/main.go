@@ -1,15 +1,15 @@
 package main
 
 import (
-	"Gorepo/go_programing/data_structure_algo_search_sort/alogo_with_go/any_base_to_decimal"
-	"Gorepo/go_programing/data_structure_algo_search_sort/alogo_with_go/convert_decimal_to_any_base"
-	"Gorepo/go_programing/data_structure_algo_search_sort/alogo_with_go/factor"
-	"Gorepo/go_programing/data_structure_algo_search_sort/alogo_with_go/fibonacci_number"
-	"Gorepo/go_programing/data_structure_algo_search_sort/alogo_with_go/find_a_number"
-	"Gorepo/go_programing/data_structure_algo_search_sort/alogo_with_go/find_two_num_in_list_sum"
-	"Gorepo/go_programing/data_structure_algo_search_sort/alogo_with_go/fizz_buzz"
-	"Gorepo/go_programing/data_structure_algo_search_sort/alogo_with_go/reverse_a_string"
-	"Gorepo/go_programing/data_structure_algo_search_sort/alogo_with_go/sum_of_number"
+	"Gorepo/go_code/data_structure_algo_search_sort/alogo_with_go/any_base_to_decimal"
+	"Gorepo/go_code/data_structure_algo_search_sort/alogo_with_go/convert_decimal_to_any_base"
+	"Gorepo/go_code/data_structure_algo_search_sort/alogo_with_go/factor"
+	"Gorepo/go_code/data_structure_algo_search_sort/alogo_with_go/fibonacci_number"
+	"Gorepo/go_code/data_structure_algo_search_sort/alogo_with_go/find_a_number"
+	"Gorepo/go_code/data_structure_algo_search_sort/alogo_with_go/find_two_num_in_list_sum"
+	"Gorepo/go_code/data_structure_algo_search_sort/alogo_with_go/fizz_buzz"
+	"Gorepo/go_code/data_structure_algo_search_sort/alogo_with_go/reverse_a_string"
+	"Gorepo/go_code/data_structure_algo_search_sort/alogo_with_go/sum_of_number"
 	"fmt"
 )
 

@@ -1,4 +1,4 @@
-module Gorepo/go_programing/learn_golang/web_service_gorilla_mux
+module Gorepo/go_code/learn_golang/web_service_gorilla_mux
 
 go 1.21.8
 
