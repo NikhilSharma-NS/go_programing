@@ -6,7 +6,7 @@ import (
 )
 
 func main() {
-
+	//
 	pattern.Pattern1(5)
 	fmt.Println()
 	pattern.Pattern2(5)
