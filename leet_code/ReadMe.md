@@ -105,6 +105,7 @@
     
 | S.No         | LeetCode Link     | Problem Solution |
 |--------------|-----------|------------|
+| 1 | [flood-fill](https://leetcode.com/problems/flood-fill/)      | [flood_fill](https://github.com/NikhilSharma-NS/go_programing/tree/master/leet_code/flood_fill)     |
 
 14.  Trie
     
@@ -169,8 +170,8 @@
 
 
 
-r-3,202,605
-p-42
+r-31,18,491
+p-44
 
 
 
